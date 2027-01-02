@@ -193,7 +193,7 @@ jobs:
               jq_filter="map(select(.os_version == \"A14\" or .os_version == \"A15\"))"
               ;;
             A16)
-              jq_filter="map(select(.os_version == \"A16\"))"
+              jq_filter="map(select(.os_version == \"A16\OP-NORD-4.json"))"
               ;;
             A17)
               jq_filter="map(select(.os_version == \"A17\"))"
